@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ивелина Прунова: Лицето на едно крайбрежно самочувствие</title>
+
+<meta name="description" content="Лайфстайл портрет за Ивелина Прунова – „Несебърското Барби“." />
+
+<!--
+  FACEBOOK / MESSENGER SHARE (Open Graph)
+  ВАЖНО:
+  - Facebook чете OG таговете от HTML-а на URL-а (не от JS след това).
+  - След като публикуваш в GitHub Pages, смени og:url и og:image с реалния адрес.
+  Пример:
+    og:url   = https://<username>.github.io/<repo>/
+    og:image = https://<username>.github.io/<repo>/ivelina-01.jpg
+-->
+<meta property="og:title" content="Ивелина Прунова: Лицето на едно крайбрежно самочувствие" />
+<meta property="og:description" content="Лайфстайл портрет, поднесен като дигитална корица." />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="bg_BG" />
+<meta property="og:url" content="https://<username>.github.io/<repo>/" />
+<meta property="og:image" content="https://<username>.github.io/<repo>/ivelina-01.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Ивелина Прунова – кадър" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Ивелина Прунова: Лицето на едно крайбрежно самочувствие" />
+<meta name="twitter:description" content="Лайфстайл портрет, поднесен като дигитална корица." />
+<meta name="twitter:image" content="https://<username>.github.io/<repo>/ivelina-01.jpg" />
+
+<style>
+  :root{
+    --bg: #0a0f1e;
+    --paper: rgba(255,255,255,.06);
+    --paper2: rgba(255,255,255,.10);
+    --line: rgba(255,255,255,.14);
+    --text: #e9edf8;
+    --muted: rgba(233,237,248,.72);
+    --shadow: 0 16px 44px rgba(0,0,0,.48);
+    --accent: #7c5cff;
+    --accent2: #2ee9a6;
+  }
+  [data-theme="light"]{
+    --bg: #f5f7fb;
+    --paper: rgba(10,14,26,.06);
+    --paper2: rgba(10,14,26,.10);
+    --line: rgba(10,14,26,.14);
+    --text: #0a0f1e;
+    --muted: rgba(10,15,30,.72);
+    --shadow: 0 16px 44px rgba(10,14,26,.18);
+    --accent: #5b4bff;
+    --accent2: #00b386;
+  }
+
+  *{ box-sizing:border-box; }
+  body{
+    margin:0;
+    font-family: ui-serif, Georgia, "Times New Roman", Times, serif;
+    background:
+      radial-gradient(1100px 700px at 15% 10%, rgba(124,92,255,.28), transparent 55%),
+      radial-gradient(900px 600px at 85% 18%, rgba(46,233,166,.18), transparent 55%),
+      linear-gradient(180deg, var(--bg), var(--bg));
+    color: var(--text);
+    line-height: 1.78;
+  }
+
+  .wrap{
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 26px 16px 56px;
+  }
+
+  .topbar{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+
+  .kicker{
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    letter-spacing:.18em;
+    text-transform: uppercase;
+    font-size: 11.5px;
+    color: var(--muted);
+    margin: 0 0 10px;
+  }
+
+  h1{
+    margin:0;
+    font-size: clamp(28px, 4.1vw, 44px);
+    line-height: 1.12;
+    letter-spacing: .2px;
+  }
+
+  .deck{
+    margin: 14px 0 0;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    font-size: 16px;
+    color: var(--muted);
+    max-width: 70ch;
+  }
+
+  .actions{
+    display:flex;
+    gap: 10px;
+    flex-wrap:wrap;
+    justify-content:flex-end;
+  }
+
+  .pill{
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    border: 1px solid var(--line);
+    background: linear-gradient(180deg, var(--paper2), var(--paper));
+    color: var(--text);
+    box-shadow: var(--shadow);
+    border-radius: 999px;
+    padding: 10px 12px;
+    cursor:pointer;
+    font-size: 13.5px;
+    display:inline-flex;
+    align-items:center;
+    gap: 8px;
+    user-select:none;
+    transition: transform .08s ease, border-color .2s ease;
+  }
+  .pill:hover{ transform: translateY(-1px); border-color: rgba(124,92,255,.32); }
+  .pill:active{ transform: translateY(0); }
+
+  .dot{
+    width: 8px; height: 8px; border-radius: 99px;
+    display:inline-block;
+    background: var(--accent);
+    box-shadow: 0 0 0 4px rgba(124,92,255,.16);
+  }
+  .dot.g{
+    background: var(--accent2);
+    box-shadow: 0 0 0 4px rgba(46,233,166,.14);
+  }
+
+  .card{
+    border: 1px solid var(--line);
+    background: linear-gradient(180deg, var(--paper2), var(--paper));
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    overflow:hidden;
+  }
+
+  .hero{
+    margin-top: 14px;
+  }
+
+  .hero img{
+    width:100%;
+    height:auto;
+    display:block;
+  }
+
+  article{
+    padding: 18px 18px 26px;
+  }
+
+  h2{
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    font-size: 16px;
+    margin: 22px 0 10px;
+    letter-spacing:.2px;
+  }
+
+  p{
+    margin: 14px 0;
+    font-size: 18px;
+  }
+
+  /* Inline gallery styles */
+  figure{
+    margin: 18px 0;
+  }
+  .figure-card{
+    border: 1px solid var(--line);
+    background: rgba(255,255,255,.04);
+    border-radius: 16px;
+    overflow:hidden;
+  }
+  .figure-card img{
+    width: 100%;
+    display:block;
+    height:auto;
+  }
+  figcaption{
+    padding: 10px 12px;
+    color: var(--muted);
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    font-size: 12.5px;
+    border-top: 1px solid var(--line);
+  }
+
+  .gallery-2{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 18px 0;
+  }
+  .gallery-2 .figure-card{ height:100%; }
+  @media (max-width: 720px){
+    .topbar{ flex-direction:column; align-items:flex-start; }
+    .actions{ justify-content:flex-start; }
+    .gallery-2{ grid-template-columns: 1fr; }
+  }
+
+  audio{ display:none; }
+</style>
+</head>
+
+<body data-theme="dark">
+  <div class="wrap">
+
+    <div class="topbar">
+      <div>
+        <p class="kicker">High‑Life / Portrait</p>
+        <h1>Ивелина Прунова: Лицето на едно крайбрежно самочувствие</h1>
+        <p class="deck">Лайфстайл портрет, поднесен като дигитална корица</p>
+      </div>
+
+      <div class="actions">
+        <button class="pill" id="themeBtn" type="button" title="Светла/тъмна тема">
+          <span class="dot" aria-hidden="true"></span> Тема
+        </button>
+        <button class="pill" id="musicBtn" type="button" title="Пусни/спри музика">
+          <span class="dot g" aria-hidden="true"></span> Музика: OFF
+        </button>
+      </div>
+    </div>
+
+    <section class="card hero">
+      <img src="ivelina-01.jpg" alt="Ивелина Прунова – снимка 1" />
+
+      <article>
+        <p>В град като Несебър красотата е част от пейзажа. Морето оформя силуетите, светлината рисува контури, а историята придава тежест. В тази среда се появява една жена, която не просто се вписва в декора, а го използва като сцена. Ивелина Прунова – популярна в медийното пространство като „Несебърското Барби“ – изгражда образ, който надхвърля клишето и се превръща в разпознаваем личен бранд.</p>
+
+        <figure class="figure-card">
+          <img src="ivelina-02.jpg" alt="Ивелина Прунова – снимка 2" loading="lazy" />
+          <figcaption>Линия, светлина, характер — образ, който държи кадъра.</figcaption>
+        </figure>
+
+        <h2>Естетика като позиция</h2>
+        <p>Псевдонимът ѝ не е случаен. Той е резултат от последователно изграждан визуален стил – силует, подчертано женствено присъствие и увереност пред камера. Но зад етикета стои стратегическо разбиране за публичност. В свят, доминиран от социални платформи и мигновено внимание, Ивелина демонстрира контрол върху образа си – внимателно подбрани кадри, ясна естетическа линия и комуникация, която поддържа интереса.</p>
+        <p>Тя не следва тенденции пасивно; тя ги адаптира към собствената си идентичност. Това е разликата между моментна популярност и устойчиво присъствие.</p>
+
+        <h2>От образованието до телевизионния екран</h2>
+        <p>Публично известна е информацията, че Ивелина е завършила „Психология“ – детайл, който често остава в сянка на визуалния ѝ имидж, но всъщност добавя дълбочина. Разбирането на човешката мотивация и поведение е ценен инструмент в среда, където вниманието е валута.</p>
+        <p>Участието ѝ в телевизионния формат „Милионер търси съпруга“ я позиционира в националното медийно пространство. Това не е просто епизод от биографията ѝ, а етап, в който личността ѝ преминава от локална разпознаваемост към по-широка аудитория.</p>
+
+        <div class="gallery-2" aria-label="Галерия">
+          <figure class="figure-card">
+            <img src="ivelina-03.jpg" alt="Ивелина Прунова – снимка 3" loading="lazy" />
+            <figcaption>Публично присъствие с отчетлива естетика.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="ivelina-04.jpg" alt="Ивелина Прунова – снимка 4" loading="lazy" />
+            <figcaption>Крайбрежна сцена, модерен силует.</figcaption>
+          </figure>
+        </div>
+
+        <h2>Конкурсната сцена и публичният профил</h2>
+        <p>През 2012 г. Ивелина печели титлата „Мис Лошо момиче“ и става втора подгласничка в конкурс „Мис Силикон“. За едни това са провокативни формати; за други – платформа за видимост. В нейния случай те функционират като катализатор. Тя използва сцената, за да консолидира образа си и да го превърне в медийно разпознаваем символ.</p>
+        <p>Важно е да се отбележи, че подобни участия изискват не само външност, а устойчивост на обществен натиск и критика. Ивелина демонстрира именно това – способност да поема публичност без колебание.</p>
+
+        <h2>Дигиталното присъствие</h2>
+        <p>Профилите ѝ в социалните мрежи показват активност, която не е хаотична, а целенасочена. Пътувания, фотосесии, моменти от ежедневието – всичко е част от внимателно поддържана визуална линия. Аудиторията ѝ не е просто наблюдател; тя участва чрез коментари, споделяния и постоянен интерес.</p>
+        <p>В контекста на съвременния лайфстайл това е форма на предприемачество – изграждане и управление на лична марка.</p>
+
+        <h2>Женственост без извинение</h2>
+        <p>Това, което отличава Ивелина Прунова, е отказът ѝ да омекотява образа си, за да бъде по-приемлива. Тя избира ясно изразена естетика и я следва последователно. В общество, което често поставя етикети, подобна позиция е форма на сила.</p>
+        <p>„Несебърското Барби“ не е просто прозвище. Това е медийна конструкция, която тя приема и трансформира в инструмент за разпознаваемост. Зад блясъка стои дисциплина – поддържане на визия, активност, комуникация и присъствие.</p>
+
+        <h2>Лайфстайл като идентичност</h2>
+        <p>Черноморският фон, динамичният социален живот и постоянният интерес към личността ѝ създават среда, в която Ивелина функционира не само като участник, а като символ на определен тип модерна женственост – видима, самоуверена и стратегически позиционирана.</p>
+        <p>Тя е пример за това как локалната популярност може да се превърне в устойчиво медийно присъствие, когато е подкрепена от ясна визия и постоянство.</p>
+      </article>
+    </section>
+  </div>
+
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+<script>
+  // THEME (persist)
+  const body = document.body;
+  const themeBtn = document.getElementById('themeBtn');
+  const storedTheme = localStorage.getItem('theme');
+  if (storedTheme === 'light' || storedTheme === 'dark') body.setAttribute('data-theme', storedTheme);
+
+  themeBtn.addEventListener('click', () => {
+    const next = body.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    body.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  });
+
+  // MUSIC toggle
+  const musicBtn = document.getElementById('musicBtn');
+  const music = document.getElementById('bgMusic');
+  let musicReady = true;
+
+  music.addEventListener('error', () => { musicReady = false; });
+
+  musicBtn.addEventListener('click', async () => {
+    if (!musicReady) {
+      alert('Не намирам song.mp3. Добави файла в същата папка като index.html.');
+      return;
+    }
+    try {
+      if (music.paused) {
+        await music.play();
+        musicBtn.textContent = 'Музика: ON';
+      } else {
+        music.pause();
+        musicBtn.textContent = 'Музика: OFF';
+      }
+    } catch(e) {
+      alert('Браузърът блокира звук без потребителско действие. Натисни бутона отново.');
+    }
+  });
+</script>
+</body>
+</html>
